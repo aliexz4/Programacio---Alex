@@ -13,3 +13,6 @@ Modalitat - Tecnològic
 
 ### **Programes:**
     1. Mastermind
+
+
+![alt text](b4d4c931-0d52-4fae-917f-56f07216b33a.png)
