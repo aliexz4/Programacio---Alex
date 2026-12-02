@@ -15,4 +15,4 @@ Modalitat - Tecnològic
     1. Mastermind
 
 
-<img src="b4d4c931-0d52-4fae-917f-56f07216b33a.png" width="200", height="200">
+<img src="b4d4c931-0d52-4fae-917f-56f07216b33a.png", width="200", height="200">
